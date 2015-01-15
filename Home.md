@@ -27,7 +27,8 @@ It's simple to use:
 
 _Note: if you got your own ActivityIndicator and UIImageView for updating (e.g. on storyboard) use_
 
-        _self.loadingIndicatorView.frame = yourActivityIndicator_
+        self.loadingIndicatorView.frame = yourActivityIndicator
 
-        _self.loadingImageView.frame = yourLoadingImageView_ 
+        self.loadingImageView.frame = yourLoadingImageView 
 
+If you have any problems, please contact me here or kudinov.dw@gmail.com
