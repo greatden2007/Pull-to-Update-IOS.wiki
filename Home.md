@@ -14,7 +14,7 @@ It's simple to use:
 
     *     [self setUpdatableAndInitWithTableView:self.tableView];
 
-    *     [self addToInnerViewImageViewWithImage: LoadingIndicatorWithStyle: WithColor: ];
+    *     [self addToInnerViewImageViewWithImage: LoadingIndicatorWithStyle: WithColor: ]; //See Note
 
 2. Add into your TableViewController.m -(void)updateInfo method
 
@@ -30,5 +30,9 @@ _Note: if you got your own ActivityIndicator and UIImageView for updating (e.g. 
         self.loadingIndicatorView.frame = yourActivityIndicator
 
         self.loadingImageView.frame = yourLoadingImageView 
+
+In this case you wan't use [self addToInnerViewImageViewWithImage: LoadingIndicatorWithStyle: WithColor: ];
+
+***
 
 If you have any problems, please contact me here or kudinov.dw@gmail.com
