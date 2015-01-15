@@ -14,7 +14,7 @@ It's simple to use:
 
     *     [self setUpdatableAndInitWithTableView:self.tableView];
 
-    *     [self addToInnerViewImageViewWithImage:[UIImage imageNamed:@"arrowDown"] LoadingIndicatorWithStyle:UIActivityIndicatorViewStyleWhiteLarge WithColor:[UIColor grayColor]];
+    *     [self addToInnerViewImageViewWithImage: LoadingIndicatorWithStyle: WithColor: ];
 
 2. Add into your TableViewController.m -(void)updateInfo method
 
